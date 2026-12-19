@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "If you use PACH SciMeta, please cite it as below."
 title: "PACH SciMeta: scientometric analysis, meta-analytic structural equation modelling and reproducible reporting of systematic reviews"
 version: 0.1.0
+doi: 10.5281/zenodo.25428848
+date-released: 2026-12-19
 license: MIT
 repository-code: "https://github.com/deangelopz/pach-scimeta"
 authors:

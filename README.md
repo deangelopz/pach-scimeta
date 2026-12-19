@@ -1,8 +1,10 @@
 # PACH SciMeta v0.1
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25428848.svg)](https://doi.org/10.5281/zenodo.25428848)
+
 PACH Enterprise · version 0.1.0 · MIT licence
 
-**How to cite:** see `CITATION.cff` (GitHub shows a "Cite this repository" button). The archived version on Zenodo carries a DOI.
+**How to cite:** see `CITATION.cff` (GitHub shows a "Cite this repository" button). Version 0.1.0 is archived on Zenodo: https://doi.org/10.5281/zenodo.25428848
 
 **Development note:** the code was written and tested with the help of Claude (Anthropic) to the author's specification; the author designed the software, checked its results and is responsible for it.
 
