@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use PACH SciMeta, please cite it as below."
+title: "PACH SciMeta: scientometric analysis, meta-analytic structural equation modelling and reproducible reporting of systematic reviews"
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/deangelopz/pach-scimeta"
+authors:
+  - family-names: Zakka
+    given-names: Wyom Paul
+    affiliation: "Department of Building, University of Jos, Nigeria"
+keywords:
+  - systematic review
+  - scientometrics
+  - bibliometrics
+  - meta-analysis
+  - MASEM
+  - TSSEM
+  - PRISMA 2020
+  - construction management

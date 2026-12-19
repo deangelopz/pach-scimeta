@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+out_*/
+results/
+meta_results/
+report_figures/
+_full_check/
+_check_s2/
+*.docx
+!test_papers/*.docx
+~$*

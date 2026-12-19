@@ -1,0 +1,11 @@
+{
+  "title": "PACH SciMeta: scientometric analysis, meta-analytic structural equation modelling and reproducible reporting of systematic reviews",
+  "upload_type": "software",
+  "description": "PACH SciMeta is a Python tool that takes a systematic review from database exports (Scopus, Web of Science, Dimensions, Google Scholar via Publish or Perish) to an editable Word manuscript. It covers import and de-duplication, performance analysis and science mapping, screening, reviewer-checked extraction of correlation matrices from PDF and Word papers, random-effects meta-analysis, two-stage structural equation modelling (TSSEM), evidence-based research gaps and PRISMA 2020 reporting, with R scripts for cross-checking in metafor and metaSEM. Development was assisted by Claude (Anthropic); the author designed the software, checked its results and is responsible for it.",
+  "creators": [
+    {"name": "Zakka, Wyom Paul", "affiliation": "Department of Building, University of Jos, Nigeria"}
+  ],
+  "license": "MIT",
+  "keywords": ["systematic review", "scientometrics", "bibliometrics", "meta-analysis", "MASEM", "TSSEM", "PRISMA 2020", "construction management"],
+  "version": "0.1.0"
+}

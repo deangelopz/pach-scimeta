@@ -1,0 +1,606 @@
+[
+ {
+  "file": "SYNTHETIC_study_01.pdf",
+  "record_id": "R0092",
+  "doi": "10.9998/synth.2021.00103",
+  "n": 371,
+  "constructs": [
+   "TMS",
+   "PU",
+   "TR",
+   "INT",
+   "ADO"
+  ],
+  "labels": [
+   "Management commitment",
+   "Usefulness",
+   "Trust in partners",
+   "Adoption intention",
+   "BIM adoption"
+  ],
+  "table": "lower_desc",
+  "pairs": {
+   "PU|TMS": 0.48,
+   "TR|TMS": 0.44,
+   "TR|PU": 0.11,
+   "INT|TMS": 0.38,
+   "INT|PU": 0.37,
+   "INT|TR": 0.27,
+   "ADO|TMS": 0.12,
+   "ADO|PU": 0.19,
+   "ADO|TR": 0.2,
+   "ADO|INT": 0.49
+  },
+  "method": "PLS-SEM",
+  "country": "China"
+ },
+ {
+  "file": "SYNTHETIC_study_02.pdf",
+  "record_id": "R0114",
+  "doi": "10.9998/synth.2022.00123",
+  "n": 365,
+  "constructs": [
+   "TMS",
+   "PU",
+   "INT",
+   "ADO"
+  ],
+  "labels": [
+   "Top management support",
+   "Perceived usefulness (PU)",
+   "Intention to adopt BIM",
+   "Actual use"
+  ],
+  "table": "fornell",
+  "pairs": {
+   "PU|TMS": 0.5,
+   "INT|TMS": 0.4,
+   "INT|PU": 0.42,
+   "ADO|TMS": 0.17,
+   "ADO|PU": 0.13,
+   "ADO|INT": 0.5
+  },
+  "method": "PLS-SEM",
+  "country": "Australia"
+ },
+ {
+  "file": "SYNTHETIC_study_03.pdf",
+  "record_id": "R0041",
+  "doi": "10.9998/synth.2018.00044",
+  "n": 195,
+  "constructs": [
+   "TMS",
+   "PU",
+   "TR",
+   "INT",
+   "ADO"
+  ],
+  "labels": [
+   "Management commitment",
+   "Perceived usefulness",
+   "Trust",
+   "Adoption intention",
+   "BIM adoption"
+  ],
+  "table": "upper",
+  "pairs": {
+   "PU|TMS": 0.38,
+   "TR|TMS": 0.32,
+   "TR|PU": 0.2,
+   "INT|TMS": 0.28,
+   "INT|PU": 0.44,
+   "INT|TR": 0.36,
+   "ADO|TMS": 0.21,
+   "ADO|PU": 0.26,
+   "ADO|TR": 0.12,
+   "ADO|INT": 0.71
+  },
+  "method": "PLS-SEM",
+  "country": "Malaysia"
+ },
+ {
+  "file": "SYNTHETIC_study_04.pdf",
+  "record_id": "R0138",
+  "doi": "10.9998/synth.2023.00149",
+  "n": 200,
+  "constructs": [
+   "PU",
+   "TR",
+   "INT",
+   "ADO"
+  ],
+  "labels": [
+   "Perceived usefulness",
+   "Trust",
+   "Intention to adopt BIM",
+   "Actual use"
+  ],
+  "table": "lower_desc",
+  "pairs": {
+   "TR|PU": 0.27,
+   "INT|PU": 0.42,
+   "INT|TR": 0.46,
+   "ADO|PU": 0.15,
+   "ADO|TR": 0.26,
+   "ADO|INT": 0.65
+  },
+  "method": "PLS-SEM",
+  "country": "Australia"
+ },
+ {
+  "file": "SYNTHETIC_study_05.docx",
+  "record_id": "R0016",
+  "doi": "10.9998/synth.2014.00014",
+  "n": 341,
+  "constructs": [
+   "TMS",
+   "PU",
+   "TR",
+   "INT",
+   "ADO"
+  ],
+  "labels": [
+   "Top management support (TMS)",
+   "Perceived usefulness",
+   "Trust",
+   "Behavioural intention",
+   "BIM adoption"
+  ],
+  "table": "fornell",
+  "pairs": {
+   "PU|TMS": 0.41,
+   "TR|TMS": 0.28,
+   "TR|PU": 0.23,
+   "INT|TMS": 0.24,
+   "INT|PU": 0.42,
+   "INT|TR": 0.44,
+   "ADO|TMS": 0.14,
+   "ADO|PU": 0.22,
+   "ADO|TR": 0.19,
+   "ADO|INT": 0.45
+  },
+  "method": "CB-SEM",
+  "country": "Ghana"
+ },
+ {
+  "file": "SYNTHETIC_study_06.pdf",
+  "record_id": "R0013",
+  "doi": "10.9998/synth.2014.00012",
+  "n": 218,
+  "constructs": [
+   "TMS",
+   "PU",
+   "TR",
+   "INT",
+   "ADO"
+  ],
+  "labels": [
+   "Top management support (TMS)",
+   "Perceived usefulness",
+   "Trust in partners",
+   "Behavioural intention",
+   "BIM adoption"
+  ],
+  "table": "upper",
+  "pairs": {
+   "PU|TMS": 0.42,
+   "TR|TMS": 0.38,
+   "TR|PU": 0.23,
+   "INT|TMS": 0.22,
+   "INT|PU": 0.32,
+   "INT|TR": 0.5,
+   "ADO|TMS": 0.1,
+   "ADO|PU": 0.24,
+   "ADO|TR": 0.24,
+   "ADO|INT": 0.5
+  },
+  "method": "PLS-SEM",
+  "country": "Australia"
+ },
+ {
+  "file": "SYNTHETIC_study_07.pdf",
+  "record_id": "R0161",
+  "doi": "10.9998/synth.2023.00148",
+  "n": 445,
+  "constructs": [
+   "TMS",
+   "PU",
+   "TR",
+   "INT",
+   "ADO"
+  ],
+  "labels": [
+   "Top management support (TMS)",
+   "Perceived usefulness",
+   "Trust",
+   "Behavioural intention",
+   "Actual use"
+  ],
+  "table": "lower_desc",
+  "pairs": {
+   "PU|TMS": 0.41,
+   "TR|TMS": 0.27,
+   "TR|PU": 0.22,
+   "INT|TMS": 0.29,
+   "INT|PU": 0.4,
+   "INT|TR": 0.33,
+   "ADO|TMS": 0.16,
+   "ADO|PU": 0.2,
+   "ADO|TR": 0.29,
+   "ADO|INT": 0.62
+  },
+  "method": "PLS-SEM",
+  "country": "Ghana"
+ },
+ {
+  "file": "SYNTHETIC_study_08.pdf",
+  "record_id": "R0153",
+  "doi": "10.9998/synth.2023.00162",
+  "n": 299,
+  "constructs": [
+   "TMS",
+   "PU",
+   "INT",
+   "ADO"
+  ],
+  "labels": [
+   "Top management support (TMS)",
+   "Perceived usefulness",
+   "Intention to adopt BIM",
+   "BIM adoption"
+  ],
+  "table": "path coefficients only",
+  "pairs": {},
+  "method": "CB-SEM",
+  "country": "Ghana"
+ },
+ {
+  "file": "SYNTHETIC_study_09.pdf",
+  "record_id": "R0074",
+  "doi": "10.9998/synth.2020.00076",
+  "n": 382,
+  "constructs": [
+   "TMS",
+   "PU",
+   "TR",
+   "INT",
+   "ADO"
+  ],
+  "labels": [
+   "Management commitment",
+   "Perceived usefulness",
+   "Inter-organisational trust",
+   "Adoption intention",
+   "BIM adoption"
+  ],
+  "table": "upper",
+  "pairs": {
+   "PU|TMS": 0.47,
+   "TR|TMS": 0.41,
+   "TR|PU": 0.23,
+   "INT|TMS": 0.21,
+   "INT|PU": 0.37,
+   "INT|TR": 0.42,
+   "ADO|TMS": 0.24,
+   "ADO|PU": 0.13,
+   "ADO|TR": 0.38,
+   "ADO|INT": 0.57
+  },
+  "method": "CB-SEM",
+  "country": "the United Kingdom"
+ },
+ {
+  "file": "SYNTHETIC_study_10.docx",
+  "record_id": "R0237",
+  "doi": "10.9998/synth.2025.00239",
+  "n": 417,
+  "constructs": [
+   "PU",
+   "TR",
+   "INT",
+   "ADO"
+  ],
+  "labels": [
+   "Perceived usefulness",
+   "Inter-organisational trust",
+   "Adoption intention",
+   "BIM adoption"
+  ],
+  "table": "lower_desc",
+  "pairs": {
+   "TR|PU": 0.09,
+   "INT|PU": 0.45,
+   "INT|TR": 0.34,
+   "ADO|PU": 0.25,
+   "ADO|TR": 0.11,
+   "ADO|INT": 0.45
+  },
+  "method": "CB-SEM",
+  "country": "Nigeria"
+ },
+ {
+  "file": "SYNTHETIC_study_11.pdf",
+  "record_id": "R0169",
+  "doi": "10.9998/synth.2024.00193",
+  "n": 263,
+  "constructs": [
+   "TMS",
+   "PU",
+   "TR",
+   "INT",
+   "ADO"
+  ],
+  "labels": [
+   "Top management support",
+   "Perceived usefulness (PU)",
+   "Inter-organisational trust",
+   "Behavioural intention",
+   "BIM adoption"
+  ],
+  "table": "fornell",
+  "pairs": {
+   "PU|TMS": 0.48,
+   "TR|TMS": 0.4,
+   "TR|PU": 0.28,
+   "INT|TMS": 0.27,
+   "INT|PU": 0.33,
+   "INT|TR": 0.5,
+   "ADO|TMS": 0.08,
+   "ADO|PU": 0.2,
+   "ADO|TR": 0.23,
+   "ADO|INT": 0.6
+  },
+  "method": "CB-SEM",
+  "country": "Malaysia"
+ },
+ {
+  "file": "SYNTHETIC_study_12.pdf",
+  "record_id": "R0028",
+  "doi": "10.9998/synth.2016.00024",
+  "n": 459,
+  "constructs": [
+   "TMS",
+   "PU",
+   "INT",
+   "ADO"
+  ],
+  "labels": [
+   "Top management support",
+   "Usefulness",
+   "Adoption intention",
+   "BIM adoption"
+  ],
+  "table": "upper",
+  "pairs": {
+   "PU|TMS": 0.45,
+   "INT|TMS": 0.26,
+   "INT|PU": 0.36,
+   "ADO|TMS": 0.14,
+   "ADO|PU": 0.16,
+   "ADO|INT": 0.63
+  },
+  "method": "CB-SEM",
+  "country": "China"
+ },
+ {
+  "file": "SYNTHETIC_study_13.pdf",
+  "record_id": "R0029",
+  "doi": "10.9998/synth.2016.00030",
+  "n": 276,
+  "constructs": [
+   "TMS",
+   "PU",
+   "INT",
+   "ADO"
+  ],
+  "labels": [
+   "Top management support",
+   "Perceived usefulness (PU)",
+   "Behavioural intention",
+   "Actual use"
+  ],
+  "table": "lower_desc",
+  "pairs": {
+   "PU|TMS": 0.47,
+   "INT|TMS": 0.35,
+   "INT|PU": 0.45,
+   "ADO|TMS": 0.16,
+   "ADO|PU": 0.18,
+   "ADO|INT": 0.56
+  },
+  "method": "PLS-SEM",
+  "country": "Australia"
+ },
+ {
+  "file": "SYNTHETIC_study_14.pdf",
+  "record_id": "R0070",
+  "doi": "10.9998/synth.2020.00080",
+  "n": 406,
+  "constructs": [
+   "TMS",
+   "PU",
+   "TR",
+   "INT",
+   "ADO"
+  ],
+  "labels": [
+   "Top management support",
+   "Usefulness",
+   "Trust in partners",
+   "Behavioural intention",
+   "BIM adoption"
+  ],
+  "table": "fornell",
+  "pairs": {
+   "PU|TMS": 0.52,
+   "TR|TMS": 0.41,
+   "TR|PU": 0.23,
+   "INT|TMS": 0.25,
+   "INT|PU": 0.39,
+   "INT|TR": 0.39,
+   "ADO|TMS": 0.21,
+   "ADO|PU": 0.37,
+   "ADO|TR": 0.28,
+   "ADO|INT": 0.55
+  },
+  "method": "CB-SEM",
+  "country": "Australia"
+ },
+ {
+  "file": "SYNTHETIC_study_15.docx",
+  "record_id": "R0103",
+  "doi": "10.9998/synth.2021.00097",
+  "n": 203,
+  "constructs": [
+   "TMS",
+   "PU",
+   "TR",
+   "INT",
+   "ADO"
+  ],
+  "labels": [
+   "Top management support",
+   "Usefulness",
+   "Trust in partners",
+   "Intention to adopt BIM",
+   "Actual use"
+  ],
+  "table": "upper",
+  "pairs": {
+   "PU|TMS": 0.52,
+   "TR|TMS": 0.43,
+   "TR|PU": 0.21,
+   "INT|TMS": 0.24,
+   "INT|PU": 0.49,
+   "INT|TR": 0.22,
+   "ADO|TMS": 0.21,
+   "ADO|PU": 0.36,
+   "ADO|TR": 0.15,
+   "ADO|INT": 0.59
+  },
+  "method": "PLS-SEM",
+  "country": "Ghana"
+ },
+ {
+  "file": "SYNTHETIC_study_16.pdf",
+  "record_id": "R0201",
+  "doi": "10.9998/synth.2024.00201",
+  "n": 311,
+  "constructs": [
+   "TMS",
+   "PU",
+   "TR",
+   "INT",
+   "ADO"
+  ],
+  "labels": [
+   "Management commitment",
+   "Perceived usefulness",
+   "Trust in partners",
+   "Adoption intention",
+   "BIM implementation"
+  ],
+  "table": "lower_desc",
+  "pairs": {
+   "PU|TMS": 0.43,
+   "TR|TMS": 0.38,
+   "TR|PU": 0.18,
+   "INT|TMS": 0.36,
+   "INT|PU": 0.45,
+   "INT|TR": 0.33,
+   "ADO|TMS": 0.11,
+   "ADO|PU": 0.31,
+   "ADO|TR": 0.21,
+   "ADO|INT": 0.6
+  },
+  "method": "CB-SEM",
+  "country": "the United Kingdom"
+ },
+ {
+  "file": "SYNTHETIC_study_17.pdf",
+  "record_id": "R0256",
+  "doi": "10.9998/synth.2025.00213",
+  "n": 142,
+  "constructs": [
+   "TMS",
+   "PU",
+   "INT",
+   "ADO"
+  ],
+  "labels": [
+   "Top management support",
+   "Perceived usefulness (PU)",
+   "Intention to adopt BIM",
+   "BIM implementation"
+  ],
+  "table": "fornell",
+  "pairs": {
+   "PU|TMS": 0.56,
+   "INT|TMS": 0.37,
+   "INT|PU": 0.4,
+   "ADO|TMS": 0.28,
+   "ADO|PU": 0.25,
+   "ADO|INT": 0.52
+  },
+  "method": "PLS-SEM",
+  "country": "the United Kingdom"
+ },
+ {
+  "file": "SYNTHETIC_study_18.pdf",
+  "record_id": "R0010",
+  "doi": "10.9998/synth.2013.00008",
+  "n": 383,
+  "constructs": [
+   "TMS",
+   "PU",
+   "INT",
+   "ADO"
+  ],
+  "labels": [
+   "Management commitment",
+   "Perceived usefulness (PU)",
+   "Behavioural intention",
+   "Actual use"
+  ],
+  "table": "upper",
+  "pairs": {
+   "PU|TMS": 0.37,
+   "INT|TMS": 0.21,
+   "INT|PU": 0.35,
+   "ADO|TMS": 0.18,
+   "ADO|PU": 0.15,
+   "ADO|INT": 0.52
+  },
+  "method": "PLS-SEM",
+  "country": "Australia"
+ },
+ {
+  "file": "SYNTHETIC_study_19.pdf",
+  "record_id": "R0025",
+  "doi": "10.9998/synth.2016.00026",
+  "n": 395,
+  "constructs": [
+   "PU",
+   "TR",
+   "INT",
+   "ADO"
+  ],
+  "labels": [
+   "Perceived usefulness",
+   "Trust in partners",
+   "Adoption intention",
+   "Actual use"
+  ],
+  "table": "lower_desc",
+  "pairs": {
+   "TR|PU": 0.26,
+   "INT|PU": 0.52,
+   "INT|TR": 0.31,
+   "ADO|PU": 0.29,
+   "ADO|TR": 0.19,
+   "ADO|INT": 0.53
+  },
+  "method": "PLS-SEM",
+  "country": "Australia"
+ }
+]
